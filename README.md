@@ -1,6 +1,21 @@
-# MyPortfolio Website
 
-A personal portfolio website showcasing my work, skills, and journey as a CS undergraduate. Designed and developed from scratch with a dark purple aesthetic.
+# Personal Portfolio Website
+
+## About the Project
+
+This is my personal portfolio website, independently developed to showcase my technical skills, projects, educational background, and professional development as a Computer Sciences and Technology undergraduate.
+
+Unlike my earlier academic portfolio project, this website represents my continued learning, improved development skills, and personal approach to web design.
+
+The portfolio serves as a central platform to present my work, technical knowledge, and development journey.
+
+## Objectives
+
+- Build a professional online presence.
+- Showcase personal and academic projects.
+- Present technical skills and areas of interest.
+- Demonstrate practical web development abilities.
+- Create a platform for professional opportunities and career development.
 
 ## Technologies Used
 
@@ -8,12 +23,35 @@ A personal portfolio website showcasing my work, skills, and journey as a CS und
 - CSS
 - JavaScript
 
-## Features
+## Key Features
 
+- Professional personal introduction
 - About Me section
-- Skills section
+- Educational background
+- Technical skills
 - Projects showcase
-- Education details
-- Contact section
+- Contact information
+- Modern user interface
 - Responsive design
-- Dark purple themed UI
+
+## Project Type
+
+Personal Project
+
+## Author
+
+**Parami Sandarenu Perera**
+
+Computer Sciences and Technology Undergraduate  
+Sabaragamuwa University of Sri Lanka
+
+## Project Purpose
+
+This portfolio was developed as part of my personal learning and professional development journey. It demonstrates my progress in web development and provides an overview of my technical abilities and practical projects.
+
+## Future Improvements
+
+- Continuously update projects and technical skills.
+- Improve website functionality and user experience.
+- Add new technologies and development achievements.
+- Enhance accessibility and responsiveness.
